@@ -1,0 +1,48 @@
+[submodule "CFG-0101.001-sysctl-hardening"]
+	path = submodules/CFG-0101.001-sysctl-hardening
+	url = https://github.com/Kdacones94/CFG-0101.001-sysctl-hardening.git
+	branch = main
+[submodule "CFG-0201.001-apparmor-hardening"]
+	path = submodules/CFG-0201.001-apparmor-hardening
+	url = https://github.com/Kdacones94/CFG-0201.001-apparmor-hardening.git
+	branch = main
+[submodule "AUD-0202.001-systemd-unit-audit"]
+	path = submodules/AUD-0202.001-systemd-unit-audit
+	url = https://github.com/Kdacones94/AUD-0202.001-systemd-unit-audit.git
+	branch = main
+[submodule "AUD-0301.001-lvm-capacity"]
+	path = submodules/AUD-0301.001-lvm-capacity
+	url = https://github.com/Kdacones94/AUD-0301.001-lvm-capacity.git
+	branch = main
+[submodule "MNT-0302.001-tmpfiles-cleanup"]
+	path = submodules/MNT-0302.001-tmpfiles-cleanup
+	url = https://github.com/Kdacones94/MNT-0302.001-tmpfiles-cleanup.git
+	branch = main
+[submodule "CFG-0401.001-sudoers-policy"]
+	path = submodules/CFG-0401.001-sudoers-policy
+	url = https://github.com/Kdacones94/CFG-0401.001-sudoers-policy.git
+	branch = main
+[submodule "CFG-0402.001-polkit-rules"]
+	path = submodules/CFG-0402.001-polkit-rules
+	url = https://github.com/Kdacones94/CFG-0402.001-polkit-rules.git
+	branch = main
+[submodule "CFG-0501.001-wireguard-audit"]
+	path = submodules/CFG-0501.001-wireguard-audit
+	url = https://github.com/Kdacones94/CFG-0501.001-wireguard-audit.git
+	branch = main
+[submodule "CFG-0601.001-nftables-baseline"]
+	path = submodules/CFG-0601.001-nftables-baseline
+	url = https://github.com/Kdacones94/CFG-0601.001-nftables-baseline.git
+	branch = main
+[submodule "CFG-0701.001-unattended-upgrades"]
+	path = submodules/CFG-0701.001-unattended-upgrades
+	url = https://github.com/Kdacones94/CFG-0701.001-unattended-upgrades.git
+	branch = main
+[submodule "MNT-0801.001-journald-retention-watchdog"]
+	path = submodules/MNT-0801.001-journald-retention-watchdog
+	url = https://github.com/Kdacones94/MNT-0801.001-journald-retention-watchdog.git
+	branch = main
+[submodule "CFG-0802.001-auditd-baseline"]
+	path = submodules/CFG-0802.001-auditd-baseline
+	url = https://github.com/Kdacones94/CFG-0802.001-auditd-baseline.git
+	branch = main
