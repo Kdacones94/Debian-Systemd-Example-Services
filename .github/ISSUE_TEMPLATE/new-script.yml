@@ -1,0 +1,136 @@
+name: New Script Request
+description: Request a new Debian systemd administration script or service packaged as a submodule
+title: "[new-script]: "
+labels: [new-script]
+assignees: ["Kdacones94"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to request a new script for Debian 13 (Trixie). Do not include passwords, private keys, tokens, or other secrets. Separate mandatory requirements from preferences where possible.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary and purpose
+      description: Describe the problem this script should solve and the desired outcome. Include a proposed kebab-case slug if you have one.
+      placeholder: Monitor free space on selected filesystems and report warnings before the filesystem fills.
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: Requested action type
+      description: Select the primary operational intent. Select "Unsure" if the request spans multiple categories.
+      options:
+        - "PRV - Provision: initial setup, package installation, creating resources"
+        - "CFG - Configure: apply desired state or modify configuration"
+        - "AUD - Audit: read-only checks, monitoring, drift detection"
+        - "MNT - Maintenance: routine upkeep, pruning, renewal, patching"
+        - "BKP - Backup/Restore: snapshots, backups, synchronization, recovery"
+        - "INC - Incident: emergency remediation, host isolation, stopping processes"
+        - Unsure - request classification
+    validations:
+      required: true
+  - type: dropdown
+    id: subsystem
+    attributes:
+      label: Subsystem
+      description: Select the primary operating system subsystem.
+      options:
+        - 01 Kernel and Hardware
+        - 02 Boot and Init
+        - 03 Storage
+        - 04 Users and Auth
+        - 05 Networking and DNS
+        - 06 Firewall
+        - 07 Packages
+        - 08 Logs and Telemetry
+        - 09 Containers and Virtualization
+        - Unsure - request classification
+    validations:
+      required: true
+  - type: dropdown
+    id: distro-scope
+    attributes:
+      label: Distribution scope
+      description: Choose whether the implementation must work across Linux distributions or target Debian or a specific tool.
+      options:
+        - Distro-agnostic (.000)
+        - Debian-specific (.001)
+        - Tool-specific (other .001+ variant)
+        - Unsure - request classification
+    validations:
+      required: true
+  - type: dropdown
+    id: scheduling
+    attributes:
+      label: Scheduling
+      description: Choose how the script should run.
+      options:
+        - One-shot service
+        - Timer with recurring cadence
+        - Manual execution only
+    validations:
+      required: true
+  - type: textarea
+    id: schedule-details
+    attributes:
+      label: Scheduling details
+      description: For a timer, specify the cadence (for example, daily or every six hours). For a one-shot service, specify when it should run (for example, at boot).
+      placeholder: daily, with Persistent=true
+  - type: textarea
+    id: packages
+    attributes:
+      label: Packages and tools
+      description: List required Debian packages, commands, and external tools. Separate required tools from optional ones.
+      placeholder: coreutils, gawk, systemd
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Required behavior and acceptance criteria
+      description: Describe inputs, outputs, configuration, expected behavior on repeated runs, failure handling, and measurable acceptance criteria. Distinguish required behavior from optional preferences.
+    validations:
+      required: true
+  - type: textarea
+    id: dry-run
+    attributes:
+      label: Dry-run expectations
+      description: Describe what --dry-run should report and confirm that it must not change system state. If a dry run is unsafe or inapplicable, explain why.
+      placeholder: --dry-run lists the files that would change and performs no modifications.
+    validations:
+      required: true
+  - type: textarea
+    id: security
+    attributes:
+      label: Privileges and security constraints
+      description: Describe required users, capabilities, readable and writable paths, network access, isolation, and handling of sensitive data. State whether the script must run without root privileges.
+    validations:
+      required: true
+  - type: textarea
+    id: rollback
+    attributes:
+      label: Rollback expectations
+      description: Describe how to undo changes or uninstall the script, which backups to retain, and how to recover from partial failures. For read-only audits, disabling the service is usually sufficient.
+    validations:
+      required: true
+  - type: checkboxes
+    id: paired-audit
+    attributes:
+      label: Paired audit check
+      description: A configuration script (CFG) and its verification check (AUD) share the same numeric identifier.
+      options:
+        - label: Also create a paired read-only AUD check for this script
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: Link related issues, submodules, manual pages, or other documentation.
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Submission check
+      options:
+        - label: I reviewed INDEX.md for existing scripts and did not include secrets in this request.
+          required: true
