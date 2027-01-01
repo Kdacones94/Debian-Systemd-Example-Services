@@ -127,6 +127,7 @@ Main
 | `CFG-0401.001` | `submodules/CFG-0401.001-sudoers-policy` | Users, Groups & Auth | `sudo, coreutils, systemd` |
 | `CFG-0402.001` | `submodules/CFG-0402.001-polkit-rules` | Users, Groups & Auth | `polkitd, gawk, coreutils, grep, systemd` |
 | `CFG-0501.001` | `submodules/CFG-0501.001-wireguard-audit` | Networking & DNS | `wireguard-tools, iproute2, coreutils, systemd` |
+| `CFG-0502.001` | `submodules/CFG-0502.001-chrony-ntp-hardening` | Networking & DNS | `chrony, apt, coreutils, systemd` |
 | `CFG-0601.001` | `submodules/CFG-0601.001-nftables-baseline` | Firewall & Packet Filter | `nftables, systemd, coreutils, grep` |
 | `CFG-0701.001` | `submodules/CFG-0701.001-unattended-upgrades` | Packages & Patching | `unattended-upgrades, apt-listchanges, apt, coreutils, systemd` |
 | `MNT-0801.001` | `submodules/MNT-0801.001-journald-retention-watchdog` | Logs & Telemetry | `systemd, coreutils` |

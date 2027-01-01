@@ -46,3 +46,7 @@
 	path = submodules/CFG-0802.001-auditd-baseline
 	url = https://github.com/Kdacones94/CFG-0802.001-auditd-baseline.git
 	branch = main
+[submodule "CFG-0502.001-chrony-ntp-hardening"]
+	path = submodules/CFG-0502.001-chrony-ntp-hardening
+	url = https://github.com/Kdacones94/CFG-0502.001-chrony-ntp-hardening.git
+	branch = main

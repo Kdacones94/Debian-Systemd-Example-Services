@@ -1,7 +1,7 @@
 # Debian Systemd Example Services — Superproject Index
 
 * **Repository:** `https://github.com/Kdacones94/Debian-Systemd-Example-Services.git`
-* **Last Re-Indexed (UTC):** `2026-12-12T02:02:29Z`
+* **Last Re-Indexed (UTC):** `2027-01-01T13:42:51Z`
 
 | Script ID | Submodule Directory | Name | Action | Subsystem | Package Dependencies | Path |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -12,6 +12,7 @@
 | `CFG-0401.001` | `submodules/CFG-0401.001-sudoers-policy` | sudoers-policy | Configure | Users, Groups & Auth | `sudo, coreutils, systemd` | `submodules/CFG-0401.001-sudoers-policy/bin/CFG-0401.001-sudoers-policy.sh` |
 | `CFG-0402.001` | `submodules/CFG-0402.001-polkit-rules` | polkit-rules | Configure | Users, Groups & Auth | `polkitd, gawk, coreutils, grep, systemd` | `submodules/CFG-0402.001-polkit-rules/bin/CFG-0402.001-polkit-rules.sh` |
 | `CFG-0501.001` | `submodules/CFG-0501.001-wireguard-audit` | wireguard-audit | Configure | Networking & DNS | `wireguard-tools, iproute2, coreutils, systemd` | `submodules/CFG-0501.001-wireguard-audit/bin/CFG-0501.001-wireguard-audit.sh` |
+| `CFG-0502.001` | `submodules/CFG-0502.001-chrony-ntp-hardening` | chrony-ntp-hardening | Configure | Networking & DNS | `chrony, apt, coreutils, systemd` | `submodules/CFG-0502.001-chrony-ntp-hardening/bin/CFG-0502.001-chrony-ntp-hardening.sh` |
 | `CFG-0601.001` | `submodules/CFG-0601.001-nftables-baseline` | nftables-baseline | Configure | Firewall & Packet Filter | `nftables, systemd, coreutils, grep` | `submodules/CFG-0601.001-nftables-baseline/bin/CFG-0601.001-nftables-baseline.sh` |
 | `CFG-0701.001` | `submodules/CFG-0701.001-unattended-upgrades` | unattended-upgrades | Configure | Packages & Patching | `unattended-upgrades, apt-listchanges, apt, coreutils, systemd` | `submodules/CFG-0701.001-unattended-upgrades/bin/CFG-0701.001-unattended-upgrades.sh` |
 | `CFG-0802.001` | `submodules/CFG-0802.001-auditd-baseline` | auditd-baseline | Configure | Logs & Telemetry | `auditd, audispd-plugins, coreutils, gawk, systemd` | `submodules/CFG-0802.001-auditd-baseline/bin/CFG-0802.001-auditd-baseline.sh` |
